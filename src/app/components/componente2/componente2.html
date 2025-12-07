@@ -1,0 +1,15 @@
+<div class="componente2">
+    <h2>{{ menuData.titulo }}</h2>
+    <nav>
+        <ul>
+            <li *ngFor="let opcion of menuData.opciones">
+                <ng-container *ngIf="opcion.funcional; else plain">
+                    <a [routerLink]="opcion.ruta" routerLinkActive="activo">{{ opcion.texto }}</a>
+                </ng-container>
+                <ng-template #plain>
+                    <input readonly [value]="opcion.texto" />
+                </ng-template>
+            </li>
+        </ul>
+    </nav>
+</div>

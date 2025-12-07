@@ -1,0 +1,36 @@
+ :root{
+	 --sidebar-width: 220px;
+	 --bg-dark: #111111;
+	 --panel-dark: #1f1f1f;
+	 --accent: #e94e77;
+	 --text-light: #e9ecef;
+ }
+ 
+ *{box-sizing:border-box}
+ html,body{height:100%;margin:0}
+ 
+ .layout{display:flex;height:100vh;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+ 
+ .sidebar{width:var(--sidebar-width);background:var(--bg-dark);color:var(--text-light);display:flex;flex-direction:column;padding:18px 12px}
+ .brand{padding:8px 0 18px;border-bottom:1px solid rgba(255,255,255,0.04)}
+ .brand-logo{font-weight:700;letter-spacing:1px;color:var(--text-light);font-size:1.25rem}
+
+.brand{background:#fff;z-index:2000}
+.brand-logo{padding:12px 6px}
+.brand-logo-img{display:block;width:160px;height:auto;object-fit:contain;margin:6px auto 0;background:transparent;box-shadow:0 1px 0 rgba(0,0,0,0.04)}
+.brand-inline-svg{display:block;width:140px;height:auto;margin:4px auto 0}
+.brand-logo-bg{display:none}
+.brand-logo-text{font-weight:700;letter-spacing:1px;color:var(--text-light);text-align:center;margin-top:6px}
+ 
+ .sidebar-widgets{margin-top:16px;display:flex;flex-direction:column;gap:18px}
+ 
+ .content{flex:1;background:linear-gradient(180deg,#131313,#0f0f10);color:var(--text-light);padding:28px}
+ .content-header h1{margin:0;font-size:1.25rem;opacity:0.95}
+ .content-body{margin-top:16px;background:transparent;padding:18px}
+ 
+ .main-panel{background:var(--panel-dark);padding:28px;border-radius:6px;min-height:320px}
+ 
+ /* small responsive tweak */
+ @media (max-width:700px){
+	 .sidebar{display:none}
+ }

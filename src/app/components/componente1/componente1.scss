@@ -1,0 +1,9 @@
+.componente1.sidebar-section{
+  display:flex;flex-direction:column;gap:10px;padding:6px 4px
+}
+.logo-compact{display:flex;align-items:center;gap:8px;padding:6px 4px}
+.logo-img{width:36px;height:36px;border-radius:6px;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center}
+.logo-text{font-weight:700;font-size:0.95rem}
+.botones-vertical button{display:block;width:100%;text-align:left;padding:8px 10px;border-radius:6px;border:none;background:transparent;color:inherit;cursor:pointer}
+.botones-vertical button.activo{background:rgba(233,78,119,0.12);box-shadow:inset 3px 0 0 var(--accent)}
+.botones-vertical button:hover{background:rgba(255,255,255,0.03)}

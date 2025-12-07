@@ -1,0 +1,12 @@
+<div class="componente1 sidebar-section">
+    <div class="logo-compact">
+        <div class="logo-img">★</div>
+        <div class="logo-text">SENA</div>
+    </div>
+
+    <div class="botones-vertical">
+        <button [class.activo]="menuActual === 'menu1'" (click)="cambiarMenu('menu1')">Menu 1</button>
+        <button [class.activo]="menuActual === 'menu2'" (click)="cambiarMenu('menu2')">Menu 2</button>
+        <button [class.activo]="menuActual === 'menu3'" (click)="cambiarMenu('menu3')">Menu 3</button>
+    </div>
+</div>
